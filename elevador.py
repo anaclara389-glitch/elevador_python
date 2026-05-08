@@ -10,6 +10,9 @@ while True:
     andar_destino = int(input("Digite o andar desejado (0, 1, 2, 3) ou -1 para sair: "))
 
     if andar_destino == -1:
+        print("Saindo do elevador...")
+        time.sleep(1)
+        
         break
     if andar_destino < 0 or andar_destino > 3:
         print("Andar inválido! Tente novamente")
